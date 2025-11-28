@@ -1,0 +1,10 @@
+$drums: stack(
+    s("bd:1").beat("0, 7?, 10", 16).gain(.5),
+    s("sd:2").beat("4,12", 16).gain(.3),
+    s("hh:4!16").gain(.3)
+  ).orbit(2)._scope()
+
+$bass: s("supersaw!8")
+  .note(sub(12, "<c# f d# [d# a#2]>/2")).orbit(3)
+  .lpf(slider(0).range(200, 5000)).lpenv("2")
+  ._pianoroll()
